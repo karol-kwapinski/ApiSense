@@ -33,3 +33,11 @@ build/
 .vscode/
 
 src/main/resources/application-local.properties
+
+### Python Bridge ###
+.venv/
+__pycache__/
+*.py[cod]
+.env
+python-bridge/.env
+storage/
