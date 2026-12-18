@@ -1,6 +1,5 @@
 package com.example.Pasieka.dto;
-
-import java.time.LocalDateTime;
+import java.time.OffsetDateTime;
 
 public record HiveSummaryResponse(
         int hiveId,
@@ -9,5 +8,5 @@ public record HiveSummaryResponse(
         Double humidityPct,
         String statusOverall,
         String audioConclusion,
-        LocalDateTime lastUpdate
+        OffsetDateTime lastUpdate
 ) {}
